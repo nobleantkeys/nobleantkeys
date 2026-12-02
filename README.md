@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Maria and I'm a senior in International Relations and a sophomore in Law (yeah, I tend to be an overachiever). I've always wanted to learn how to code and eventually decided to begin my coding journey with data analysis as I feel it aligns pretty well with my current majors. I'm also really interested in business and international trade, so I often try to incorporate these themes into my projects.
+My name is Maria and I graduated in International Relations and I'm also a sophomore in Law (yeah, I tend to be an overachiever). I've always wanted to learn how to code and eventually decided to begin my coding journey with data analysis as I feel it aligns pretty well with my current majors. I'm also really interested in business and international trade, so I often try to incorporate these themes into my projects.
 
 ## 📚 Currently Studying
 
